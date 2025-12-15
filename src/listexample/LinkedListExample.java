@@ -10,7 +10,7 @@ public class LinkedListExample {
 
         // declaring list
         List<Integer> list1 = new LinkedList<>() {};
-
+        // add some lines
         // add data
         list1.add(23);
         list1.add(44);
@@ -24,13 +24,11 @@ public class LinkedListExample {
         //list1.add(null);
 
         System.out.println("list1 is : "+list1);
-
         // remove data
         list1.remove(2);
         System.out.println("list1 after removing 2nd index : "+list1);
         list1.remove(3);
         System.out.println("list1 after removing 3rd index : "+list1);
-
         // search data
         System.out.println("3rd index element is : "+list1.get(3));
         System.out.println("6th index element is : "+list1.get(6));
